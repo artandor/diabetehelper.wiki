@@ -1,1 +1,1 @@
-Wikipedia for Meal page
+Wikipedia for Meal pages.
